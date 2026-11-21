@@ -4,7 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "SigmaOS alpm-rs component (Arch Linux inspired)"
-upstream = []
+upstream = ["https://github.com/archlinux/alpm", "https://github.com/archlinux/alpm.rs"]
 
 [contract]
 provides = ["component"]
