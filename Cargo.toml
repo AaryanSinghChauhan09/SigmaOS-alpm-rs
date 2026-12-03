@@ -2,7 +2,7 @@
 name = "sigmaos-alpm-rs"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
-description = "Rust bindings for the ALPM library — SigmaOS component inspired by Arch Linux infrastructure."
+license = "GPL-3.0-or-later"
+description = "Rust bindings for the ALPM library — SigmaOS component SigmaOS-native component"
 
 [dependencies]

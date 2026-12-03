@@ -1,7 +1,7 @@
 # SigmaOS-SigmaOS-alpm-rs Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-alpm-rs provides SigmaOS alpm-rs component (Arch Linux inspired) for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-SigmaOS-alpm-rs provides SigmaOS alpm-rs component (SigmaOS inspired) for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
 - Single Responsibility

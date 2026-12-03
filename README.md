@@ -1,6 +1,6 @@
 # SigmaOS-alpm-rs
 
-SigmaOS alpm-rs component (Arch Linux inspired)
+SigmaOS alpm-rs component (SigmaOS inspired)
 
 - **Category:** Package Management
 - **Engine:** package_manager
