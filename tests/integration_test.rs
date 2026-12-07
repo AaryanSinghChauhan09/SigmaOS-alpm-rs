@@ -1,4 +1,4 @@
-use sigmaos_alpm_rs::{compare_versions, parse_dep, vercmp, Package, Version};
+use sigmaos_alpm_rs::{compare_versions, vercmp, Package, Version};
 use std::cmp::Ordering;
 
 #[test]
