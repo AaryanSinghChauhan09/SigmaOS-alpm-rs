@@ -2,7 +2,7 @@
 //!
 //! Usage: sigmaos-alpm-rs vercmp <v1> <v2> | parse-dep <spec> | version <ver>
 
-use sigmaos_alpm_rs::{Version, compare_versions, parse_dep};
+use sigmaos_alpm_rs::{compare_versions, parse_dep, Version};
 use std::process::ExitCode;
 
 fn main() -> ExitCode {

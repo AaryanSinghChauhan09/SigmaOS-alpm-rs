@@ -1,4 +1,4 @@
-use sigmaos_alpm_rs::{Package, Version, compare_versions, parse_dep, vercmp};
+use sigmaos_alpm_rs::{compare_versions, parse_dep, vercmp, Package, Version};
 use std::cmp::Ordering;
 
 #[test]
@@ -15,7 +15,10 @@ fn version_parse_and_format_roundtrip() {
 #[test]
 fn vercmp_equal_versions() {
     assert_eq!(
-        vercmp(&Version::parse("1.0-1").unwrap(), &Version::parse("1.0-1").unwrap()),
+        vercmp(
+            &Version::parse("1.0-1").unwrap(),
+            &Version::parse("1.0-1").unwrap()
+        ),
         Ordering::Equal
     );
 }

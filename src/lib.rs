@@ -57,7 +57,11 @@ impl Version {
             Some((v, r)) => (v.to_string(), r.to_string()),
             None => (rest.to_string(), String::new()),
         };
-        Ok(Self { epoch, pkgver, pkgrel })
+        Ok(Self {
+            epoch,
+            pkgver,
+            pkgrel,
+        })
     }
 
     /// Full version string with epoch prefix when non-zero.
@@ -121,10 +125,7 @@ fn rpmvercmp(a: &str, b: &str) -> std::cmp::Ordering {
             // Compare numeric runs by length then lexically (no leading zeros).
             let (ar, br) = (take_digits(a), take_digits(b));
             let (an, bn) = (trim_zeros(ar), trim_zeros(br));
-            let ord = an
-                .len()
-                .cmp(&bn.len())
-                .then_with(|| an.cmp(bn));
+            let ord = an.len().cmp(&bn.len()).then_with(|| an.cmp(bn));
             if ord != Ordering::Equal {
                 return ord;
             }
@@ -206,7 +207,11 @@ pub fn parse_dep(spec: &str) -> Result<Dep, AlpmError> {
             }
             b'<' | b'>' => {
                 op_pos = Some(i);
-                op_len = if bytes.get(i + 1) == Some(&b'=') { 2 } else { 1 };
+                op_len = if bytes.get(i + 1) == Some(&b'=') {
+                    2
+                } else {
+                    1
+                };
                 break;
             }
             _ => {}
@@ -321,10 +326,7 @@ mod tests {
 
     #[test]
     fn test_vercmp_epoch() {
-        assert_eq!(
-            compare_versions("2:1.0-1", "1:9.9-9"),
-            Ordering::Greater
-        );
+        assert_eq!(compare_versions("2:1.0-1", "1:9.9-9"), Ordering::Greater);
     }
 
     #[test]
