@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-alpm-rs CLI — ALPM algorithms toolkit.
 //!
 //! Usage: sigmaos-alpm-rs vercmp <v1> <v2> | parse-dep <spec> | version <ver>

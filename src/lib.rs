@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! Pure-Rust ALPM algorithms for SigmaOS.
 //!
 //! Ports the core logic of `archlinux/alpm` / `alpm.rs` that SigmaOS needs
