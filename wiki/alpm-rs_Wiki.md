@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-alpm-rs Component Wiki
+# SigmaOS-alpm-rs Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-alpm-rs provides SigmaOS alpm-rs component (SigmaOS inspired) for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS alpm-rs component (SigmaOS inspired)
 
-## Principles
-- Single Responsibility
-- SigmaOS-alpm-rs Abstraction
-- Fail-Fast on SigmaOS-alpm-rs Initialization Errors
-- Deterministic SigmaOS-alpm-rs Setup
-- Clear Abstraction Over SigmaOS-alpm-rs APIs
-- Composition over Inheritance for SigmaOS-alpm-rs extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-alpm-rs follows a SigmaOS-alpm-rs pattern:
-- **SigmaOS-alpm-rs Core**: Provides SigmaOS-alpm-rs support, SigmaOS-alpm-rs management, and SigmaOS-alpm-rs tracking
-- **Management**: Supports SigmaOS-alpm-rs management, SigmaOS-alpm-rs configuration, and SigmaOS-alpm-rs lifecycle
-- **Tracking**: Supports SigmaOS-alpm-rs status, SigmaOS-alpm-rs tracking, and SigmaOS-alpm-rs lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-alpm-rs configurations or unsupported SigmaOS-alpm-rs types
+- **Provides:** component
+- **Maturity:** Implemented
+- **Language:** rust
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-alpm-rs by given configuration
--  - Register a SigmaOS-alpm-rs by given name
--  - Get SigmaOS-alpm-rs status and SigmaOS-alpm-rs availability
--  - Track SigmaOS-alpm-rs management and SigmaOS-alpm-rs tracking
-- Error types for SigmaOS-alpm-rs failure scenarios or unsupported SigmaOS-alpm-rs types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-alpm-rs configuration
-2. **Act**: Execute the code under test (SigmaOS-alpm-rs init, SigmaOS-alpm-rs management)
-3. **Assert**: Verify the expected SigmaOS-alpm-rs results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-alpm-rs-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-alpm-rs initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-alpm-rs failure scenarios
-- Unit tests provided for SigmaOS-alpm-rs management and configuration
-- Integration tests for full SigmaOS-alpm-rs system with actual SigmaOS-alpm-rs integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-alpm-rs types
-- Expand SigmaOS-alpm-rs capabilities (SigmaOS-alpm-rs features, SigmaOS-alpm-rs configurations, SigmaOS-alpm-rs tracking)
-- Add lifecycle features (SigmaOS-alpm-rs tracking, SigmaOS-alpm-rs lifecycle, SigmaOS-alpm-rs propagation)
-- Create integration tests with actual SigmaOS-alpm-rs systems and SigmaOS-alpm-rs integration
-- Implement SigmaOS-alpm-rs persistence and SigmaOS-alpm-rs state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
