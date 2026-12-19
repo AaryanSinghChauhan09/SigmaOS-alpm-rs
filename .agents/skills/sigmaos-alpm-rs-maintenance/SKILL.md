@@ -1,6 +1,6 @@
 ---
 name: sigmaos-alpm-rs-maintenance
-description: Maintain SigmaOS-alpm-rs (system): SigmaOS alpm-rs component (SigmaOS inspired)
+description: "Maintain SigmaOS-alpm-rs (system): SigmaOS alpm-rs component (SigmaOS inspired)"
 ---
 
 # SigmaOS-alpm-rs Maintenance & Parity Skill
