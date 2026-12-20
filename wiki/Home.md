@@ -1,6 +1,6 @@
 # SigmaOS-alpm-rs
 
-SigmaOS alpm-rs component (SigmaOS inspired)
+sigmaos-alpm-rs CLI — ALPM algorithms toolkit.
 
 ## Overview
 
