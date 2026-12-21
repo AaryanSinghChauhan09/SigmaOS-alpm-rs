@@ -4,7 +4,7 @@ SigmaOS alpm-rs component (SigmaOS inspired)
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-alpm-rs`
 - **Maturity:** Implemented
 - **Language:** rust
 
