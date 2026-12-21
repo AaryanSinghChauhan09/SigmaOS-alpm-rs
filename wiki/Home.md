@@ -4,7 +4,7 @@ sigmaos-alpm-rs CLI — ALPM algorithms toolkit.
 
 ## Overview
 
-`SigmaOS-alpm-rs` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-alpm-rs` — sigmaos-alpm-rs CLI — ALPM algorithms toolkit. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
