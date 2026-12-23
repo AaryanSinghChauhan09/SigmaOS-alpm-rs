@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "sigmaos-alpm-rs CLI — ALPM algorithms toolkit"
+license = "GPL-3.0-or-later"
 upstream = ["https://github.com/archlinux/alpm", "https://github.com/archlinux/alpm.rs"]
 
 [contract]
