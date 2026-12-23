@@ -1,6 +1,6 @@
 # SigmaOS-alpm-rs
 
-- **Description:** sigmaos-alpm-rs CLI — ALPM algorithms toolkit
+- **Description:** ALPM algorithms toolkit
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~430 non-empty LOC
 - **Tests:** `tests/` present

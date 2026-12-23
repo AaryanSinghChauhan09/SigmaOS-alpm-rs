@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** sigmaos-alpm-rs CLI — ALPM algorithms toolkit
+- **Description:** ALPM algorithms toolkit
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-alpm-rs` · Version `0.1.0` · Kind `package_manager` · Category `Package Management`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
